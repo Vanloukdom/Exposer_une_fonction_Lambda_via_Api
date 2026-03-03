@@ -1,0 +1,17 @@
+.terraform
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+.terraform.tfvars
+*.tfvars.json
+*.tfvars
+*.log
+*.tfplan
+*.zip
+.terraformrc
+terraform.rc
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*.swp
